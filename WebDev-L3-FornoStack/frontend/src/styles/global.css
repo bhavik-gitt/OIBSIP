@@ -1,0 +1,9 @@
+body { background: #fcf6eb; color: #292017; font: 1rem system-ui; margin: 0 }
+main { width: min(88%, 34rem); margin: 14vh auto }
+header { font: italic bold 2rem Georgia; color: #b33414 }
+h1 { font: bold clamp(2rem, 6vw, 3rem) Georgia; letter-spacing: -.04em }
+dl { border-top: 2px solid; margin-bottom: 2rem }
+div { display: flex; justify-content: space-between; padding: 1.2rem 0; border-bottom: 1px solid #cfc5b3 }
+dd { font-weight: 600; text-align: right; margin-left: .5rem }
+button { background: #a52d10; color: white; font: inherit; padding: .8rem 1.4rem; border: none; border-radius: 2rem; cursor: pointer }
+button:disabled { opacity: .6 }
